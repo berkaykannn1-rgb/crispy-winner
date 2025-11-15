@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+body {
+    font-family: 'VT323', monospace;
+    /* Arka plan resmi ayarları */
+    background-image: url('plan.gif');
+    background-size: cover; /* Resmi tüm alanı kaplayacak şekilde boyutlandırır */
+    background-position: center; /* Resmi ortalar */
+    background-attachment: fixed; /* Sayfa kaydırılsa bile arka plan sabit kalır */
+    background-color: #373737; /* Resim yüklenemezse görünecek olan renk */
+    color: #FFF;
+    min-height: 100vh;
+    margin: 0;
+    text-shadow: 2px 2px #000;
+    /* Kutu artık ortalanmayacak, padding ile sol üstte konumlanacak */
+    padding: 20px; 
+    box-sizing: border-box; /* Padding'in toplam genişlik/yüksekliğe dahil edilmesini sağlar */
+}
+
+.container {
+    width: 90%;
+    max-width: 200px;
+    background-color: #C6C6C6;
+    border: 4px solid #585858;
+    box-shadow: 0 0 0 4px #333, 4px 4px 0 4px #000;
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+/* Minecraft Creeper temalı başlık */
+.minecraft-title {
+    font-size: 1.6em;
+    color: #4CAF50; /* Creeper yeşili */
+    margin-top: 0;
+    background-color: #333; /* Koyu gri arkaplan */
+    padding: 10px;
+    border: 2px solid #000;
+    box-shadow: inset 2px 2px #555, inset -2px -2px #222;
+    text-shadow: 2px 2px #000;
+}
+
+h1 {
+    /* Genel h1 stilini boş bırakabilir veya minecraft-title'a taşıyabiliriz */
+}
+
+.reminder-card {
+    background-color: #7B7B7B;
+    border: 2px solid #373737;
+    padding: 15px;
+    margin-bottom: 15px;
+    font-size: 1em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    box-shadow: inset 2px 2px #585858, inset -2px -2px #A0A0A0;
+}
+
+.mc-button {
+    font-family: 'VT323', monospace;
+    font-size: 1em;
+    color: #FFF;
+    text-shadow: 2px 2px #000A;
+    background-color: #556B2F; /* Koyu yeşil */
+    border: 2px solid #373737;
+    padding: 10px 20px;
+    cursor: pointer;
+    box-shadow: 2px 2px #585858, -2px -2px #A0A0A0;
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+.mc-button:active {
+    top: 2px;
+    left: 2px;
+    box-shadow: none;
+}
+
+.mc-button:hover {
+    background-color: #6B8E23; /* Üzerine gelince daha parlak yeşil */
+}

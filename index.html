@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitamin Hatırlatıcı</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#8a593a"/>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="minecraft-title">Vitamin Takibi</h1>
+        </header>
+        <main>
+            <div id="b12-reminder" class="reminder-card">
+                <span class="reminder-text"></span>
+                <button class="mc-button take-button" data-vitamin="b12" style="display: none;">İçtim!</button>
+            </div>
+            <div id="d-vitamin-reminder" class="reminder-card">
+                <span class="reminder-text"></span>
+                <button class="mc-button take-button" data-vitamin="d" style="display: none;">İçtim!</button>
+            </div>
+            <button id="notification-permission" class="mc-button">Bildirimlere İzin Ver</button>
+            <button id="test-notification" class="mc-button" style="margin-top: 10px;">Test Bildirimi Gönder</button>
+            <button id="reset-vitamins" class="mc-button" style="margin-top: 10px;">Sayaçları Sıfırla</button>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
